@@ -12,13 +12,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		EFC10B932EB32E80001F395C /* tugas (swift ui).app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "tugas (swift ui).app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFC10B932EB32E80001F395C /* mvvm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mvvm.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EFC10B952EB32E80001F395C /* tugas (swift ui) */ = {
+		EFC10B952EB32E80001F395C /* mvvm */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "tugas (swift ui)";
+			path = mvvm;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -39,7 +39,7 @@
 		EFC10B8A2EB32E80001F395C = {
 			isa = PBXGroup;
 			children = (
-				EFC10B952EB32E80001F395C /* tugas (swift ui) */,
+				EFC10B952EB32E80001F395C /* mvvm */,
 				EFC10B942EB32E80001F395C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -47,7 +47,7 @@
 		EFC10B942EB32E80001F395C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EFC10B932EB32E80001F395C /* tugas (swift ui).app */,
+				EFC10B932EB32E80001F395C /* mvvm.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,9 +55,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		EFC10B922EB32E80001F395C /* tugas (swift ui) */ = {
+		EFC10B922EB32E80001F395C /* mvvm */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EFC10B9E2EB32E83001F395C /* Build configuration list for PBXNativeTarget "tugas (swift ui)" */;
+			buildConfigurationList = EFC10B9E2EB32E83001F395C /* Build configuration list for PBXNativeTarget "mvvm" */;
 			buildPhases = (
 				EFC10B8F2EB32E80001F395C /* Sources */,
 				EFC10B902EB32E80001F395C /* Frameworks */,
@@ -68,15 +68,15 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				EFC10B952EB32E80001F395C /* tugas (swift ui) */,
+				EFC10B952EB32E80001F395C /* mvvm */,
 			);
-			name = "tugas (swift ui)";
+			name = mvvm;
 			packageProductDependencies = (
 				EFC10BBA2EB45769001F395C /* SwiftyJSON */,
 				EFC10BBD2EB4577E001F395C /* Alamofire */,
 			);
 			productName = "tugas (swift ui)";
-			productReference = EFC10B932EB32E80001F395C /* tugas (swift ui).app */;
+			productReference = EFC10B932EB32E80001F395C /* mvvm.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -87,14 +87,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
+				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					EFC10B922EB32E80001F395C = {
 						CreatedOnToolsVersion = 26.0;
 					};
 				};
 			};
-			buildConfigurationList = EFC10B8E2EB32E80001F395C /* Build configuration list for PBXProject "tugas (swift ui)" */;
+			buildConfigurationList = EFC10B8E2EB32E80001F395C /* Build configuration list for PBXProject "mvvm" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				EFC10B922EB32E80001F395C /* tugas (swift ui) */,
+				EFC10B922EB32E80001F395C /* mvvm */,
 			);
 		};
 /* End PBXProject section */
@@ -196,6 +196,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -252,6 +253,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -322,7 +324,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EFC10B8E2EB32E80001F395C /* Build configuration list for PBXProject "tugas (swift ui)" */ = {
+		EFC10B8E2EB32E80001F395C /* Build configuration list for PBXProject "mvvm" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EFC10B9C2EB32E83001F395C /* Debug */,
@@ -331,7 +333,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EFC10B9E2EB32E83001F395C /* Build configuration list for PBXNativeTarget "tugas (swift ui)" */ = {
+		EFC10B9E2EB32E83001F395C /* Build configuration list for PBXNativeTarget "mvvm" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EFC10B9F2EB32E83001F395C /* Debug */,
